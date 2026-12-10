@@ -16,7 +16,7 @@ function App() {
     <button className="bg-blue-500 w-full text-center py-2 rounded-full my-4 text-white">Subscribe Now</button>
 
   </form>
-  <p className="my-4 text-sm">We value your time</p>
+  <p className="my-4 text-sm">We value your privacy</p>
  </div>
 </div>
 
